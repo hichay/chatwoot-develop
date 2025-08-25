@@ -3,6 +3,8 @@
 
 ___
 
+1: docker compose run --rm rails bundle exec rails db:chatwoot_prepare (tạo database chatwoot_production)
+2: kiểm tra giá trị INSTALLATION_PRICING_PLAN = "community" thành "enterprise"
 # Chatwoot
 
 The modern customer support platform, an open-source alternative to Intercom, Zendesk, Salesforce Service Cloud etc.
